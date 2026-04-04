@@ -1,29 +1,70 @@
-# Power BI Developer Portfolio
+# AR Monitoring Dashboard (MVP)
 
-This repository documents my work building data analytics dashboards using:
+## Overview
+This dashboard was designed to help companies monitor accounts receivable and prioritize collections more effectively. It transforms static aging reports into an interactive, decision-focused tool.
+
+## Problem
+Many companies rely on outdated or static reports to track receivables. This makes it difficult to identify which customers require immediate follow-up, leading to delayed collections and reduced cash flow.
+
+## Solution
+This dashboard centralizes receivables data into a single view and introduces prioritization through:
+
+- Overdue balance visibility
+- Customer-level risk indicators
+- Urgency-based prioritization
+- Drillthrough investigation by customer
+
+## Key Features
+
+### Executive Overview
+![Executive Overview](AR%20Executive%20Overview.png)
+
+- High-level KPI summary  
+- Aging breakdown of receivables  
+- Identification of highest-risk customers  
+
+---
+
+### Collections Commander
+![Collections Commander](Collections%20Commander.png)
+
+- Prioritized list of customers based on overdue balances  
+- Aging bucket classification  
+- Designed for daily collections workflow  
+
+---
+
+### Customer Investigation
+![Customer Investigation](Customer%20Investigation.png)
+
+- Drillthrough from summary view  
+- Detailed invoice-level breakdown  
+- Customer-specific risk visibility  
+
+---
+
+## Business Impact
+
+- Faster identification of priority accounts  
+- Improved collections efficiency  
+- Increased visibility into receivables risk  
+- Better cash flow decision-making  
+
+---
+
+## Tools Used
 
 - Power BI  
-- Microsoft Entra ID (Azure AD)  
-- Power Platform  
-- Microsoft Graph API  
-- Python + SQL for data pipelines  
+- DAX  
+- Data modeling for receivables tracking  
 
-## Current Projects
-- Personal Finance Dashboard (Power BI)  
-- Stock Market Screener Dashboard  
-- SaaS Analytics Template  
+---
 
-## Goals
-- Build reusable Power BI templates  
-- Automate dataset refresh with Microsoft APIs  
-- Share dashboards securely using tenant-based identity models  
-## Personal Finance & Cash Flow Dashboard
+## Future Vision (SaaS Direction)
 
-This dashboard demonstrates:
-- KPI tracking (Income, Spending, Net Cash Flow, Savings Rate)
-- Category-level spending analysis
-- Trend analysis over time
-- Interactive filters and slicers
+This MVP represents the foundation for a larger AR monitoring platform that could include:
 
-### Dashboard Preview
-![Dashboard Screenshot](personal-finance-dashboard.png)
+- Automated follow-up prioritization  
+- Risk scoring algorithms  
+- Real-time alerts for overdue accounts  
+- Collections workflow tracking  
