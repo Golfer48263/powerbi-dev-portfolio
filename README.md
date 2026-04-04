@@ -1,3 +1,14 @@
+# Power BI Developer Portfolio
+
+This repository showcases my work building data analytics dashboards focused on finance, operations, and decision support.
+
+---
+
+## Featured Projects
+
+### AR Monitoring Dashboard (MVP)
+A collections-focused dashboard designed to help companies prioritize receivables and improve cash flow visibility.
+
 # AR Monitoring Dashboard (MVP)
 
 ## Overview
@@ -68,3 +79,21 @@ This MVP represents the foundation for a larger AR monitoring platform that coul
 - Risk scoring algorithms  
 - Real-time alerts for overdue accounts  
 - Collections workflow tracking  
+---
+
+## Personal Finance Dashboard
+
+A financial tracking dashboard designed to monitor spending, income, and overall cash flow trends.
+
+![Personal Finance Dashboard](personal-finance-dashboard.png)
+
+### Key Features
+
+- Income vs expense tracking  
+- Spending breakdown by category  
+- Cash flow trend analysis  
+- KPI summary (savings rate, total spending, net flow)  
+
+### Purpose
+
+This project demonstrates foundational dashboard design, KPI structuring, and financial data visualization.
